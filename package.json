@@ -1,0 +1,39 @@
+{
+  "name": "pragmatic-review",
+  "version": "0.1.0",
+  "description": "Cross-harness pragmatic code and design review skill with an expected-loss vs. architectural-entropy gate for Antigravity, Pi, Codex, Claude Code, and Herdr.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xwell/pragmatic-review.git"
+  },
+  "homepage": "https://github.com/xwell/pragmatic-review#readme",
+  "bugs": {
+    "url": "https://github.com/xwell/pragmatic-review/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "agent-skill",
+    "agentskills",
+    "pi-package",
+    "code-review",
+    "antigravity",
+    "codex",
+    "claude-code",
+    "herdr"
+  ],
+  "files": [
+    "skills",
+    "prompts",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "skills": ["./skills"],
+    "prompts": ["./prompts/*.md"]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
